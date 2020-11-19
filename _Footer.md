@@ -1,4 +1,4 @@
 ### This is Footer
 
-Write Anything you want.\n
-You can see it anyWhere !
+Write Anything you want.
+You can see it anyWhere ! 
